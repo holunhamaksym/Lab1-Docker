@@ -1,0 +1,10 @@
+services:
+  gameworld:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: gameworld-image:1.0
+    container_name: gameworld-compose
+    ports:
+      - "8080:80"
+    restart: unless-stopped
